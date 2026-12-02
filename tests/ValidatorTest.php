@@ -9,9 +9,9 @@ use Respect\Validation\Validator as v;
 /**
  * Test validator
  */
-class ValidatorTest extends PHPUnit_Framework_TestCase
+class ValidatorTest extends \PHPUnit\Framework\TestCase
 {
-    public function setUp()
+    protected function setUp(): void
     {
         parent::setUp();
     }
